@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OZIA | وسادة الرقبة الطبية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #25d366;
+            /* لون الواتساب */
+            --secondary-color: #e63946;
+            /* لون الخصم */
+            --text-dark: #333;
+            --bg-light: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: var(--text-dark);
+        }
+
+        .header {
+            text-align: center;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header img {
+            max-width: 120px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            padding: 15px;
+        }
+
+        .product-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .shipping-tag {
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .discount-badge {
+            background: var(--secondary-color);
+            color: #fff;
+            padding: 2px 10px;
+            border-radius: 5px;
+            float: left;
+            font-size: 0.9rem;
+        }
+
+        .product-image {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .price-section {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 1.2rem;
+            margin-left: 10px;
+        }
+
+        .new-price {
+            color: var(--secondary-color);
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .tax-info {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .features {
+            background: var(--bg-light);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .features h3 {
+            margin-top: 0;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .features li::before {
+            content: "✓";
+            color: var(--primary-color);
+            margin-left: 10px;
+            font-weight: bold;
+        }
+
+        .order-button {
+            display: block;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .order-button:hover {
+            transform: scale(1.02);
+        }
+
+        .footer-info {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        /* زر واتساب عائم */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1 style="color: #333; margin: 0;">اوزيا <span style="color:rgb(229, 131, 10)">OZIA</span></h1>
+    </div>
+
+    <div class="container">
+        <span class="discount-badge">خصم 30%</span>
+        <div class="product-title">وسادة الرقبة الطبية المريحة
+        </div>
+        <div class="shipping-tag">توصيل مجاني</div>
+        <p style="color: #0056b3;">أفضل حل لآلام الرقبة والكتفين أثناء النوم والسفر.</p>
+
+        <img src="image-1.jpg" alt="وسادة الرقبة" class="product-image">
+
+        <div class="price-section">
+            <span class="old-price">20 ريال عماني</span>
+            <span class="new-price">14 ريال عماني</span>
+
+            <div style="color: #28a745; font-weight: bold; margin-top: 10px;">تم بيع 4250 قطعة حتى الآن!</div>
+        </div>
+
+        <div class="features">
+            <h3>تفاصيل المنتج</h3>
+            <ul>
+                <li>مصنوعة من "Memory Foam" عالي الجودة.</li>
+                <li>تصميم مريح يدعم منحنى الرقبة الطبيعي.</li>
+                <li>غطاء خارجي ناعم وقابل للغسل.</li>
+                <li>مثالية للسفر، المكتب، أو الاستخدام المنزلي.</li>
+                <li>تساعد في تقليل الشخير وتحسين جودة النوم.</li>
+                <li>تنبيه عند وضعية النوم الخاطئة.</li>
+            </ul>
+        </div>
+
+        <a href="https://wa.me/201121216901?text=أريد%20طلب%20وسادة%20الرقبة%20الطبية%20بسعر%2014%20ريال"
+            class="order-button">
+            اطلب الآن عبر واتساب
+        </a>
+
+        <div class="footer-info">
+            <p>توصيل لجميع انحاء سلطنة عمان </p>
+            <p>الدفع عند الاستلام</p>
+
+        </div>
+    </div>
+
+    <a href="https://wa.me/message/UIER34JGH6A2H1" class="whatsapp-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="35" alt="واتساب">
+    </a>
+
+</body>
+
+</html>
